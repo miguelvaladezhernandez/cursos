@@ -1,0 +1,1442 @@
+[
+  {
+    "numero": "001",
+    "clave": "exam-title",
+    "nombre": "Título del examen y descripción de 20 reactivos",
+    "grupo": "Encabezado",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "002",
+    "clave": "instructions",
+    "nombre": "Instrucciones del examen",
+    "grupo": "Inicio",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "003",
+    "clave": "preview-warning",
+    "nombre": "Aviso para abrir desde la vista previa de iPhone",
+    "grupo": "Inicio sin JavaScript",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "004",
+    "clave": "topic-1",
+    "nombre": "1. La comunicación",
+    "grupo": "Temas",
+    "pantalla": "Examen · inicio",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "005",
+    "clave": "topic-2",
+    "nombre": "2. Vocabulario con \"ll\"",
+    "grupo": "Temas",
+    "pantalla": "Examen · inicio",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "006",
+    "clave": "topic-3",
+    "nombre": "3. Ortografía S (-oso, -osa, -ísimo, -ísima)",
+    "grupo": "Temas",
+    "pantalla": "Examen · inicio",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "007",
+    "clave": "topic-4",
+    "nombre": "4. Tipos de instructivo",
+    "grupo": "Temas",
+    "pantalla": "Examen · inicio",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "008",
+    "clave": "topic-5",
+    "nombre": "5. Sufijos con Z (-ez, -anza, -azo, -eza)",
+    "grupo": "Temas",
+    "pantalla": "Examen · inicio",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "009",
+    "clave": "topic-6",
+    "nombre": "6. Numerales para ordenar",
+    "grupo": "Temas",
+    "pantalla": "Examen · inicio",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "010",
+    "clave": "topic-7",
+    "nombre": "7. Partes de texto argumentativo",
+    "grupo": "Temas",
+    "pantalla": "Examen · inicio",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "011",
+    "clave": "topic-8",
+    "nombre": "8. Elementos de una argumentación",
+    "grupo": "Temas",
+    "pantalla": "Examen · inicio",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "012",
+    "clave": "topic-9",
+    "nombre": "9. Verbo modo indicativo",
+    "grupo": "Temas",
+    "pantalla": "Examen · inicio",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "013",
+    "clave": "topic-10",
+    "nombre": "10. Características de un instructivo",
+    "grupo": "Temas",
+    "pantalla": "Examen · inicio",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "014",
+    "clave": "topic-11",
+    "nombre": "11. El cartel y sus tipos",
+    "grupo": "Temas",
+    "pantalla": "Examen · inicio",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "015",
+    "clave": "topic-12",
+    "nombre": "12. Verbo infinitivo",
+    "grupo": "Temas",
+    "pantalla": "Examen · inicio",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "016",
+    "clave": "student-name",
+    "nombre": "Nombre del alumno, opcional",
+    "grupo": "Inicio",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "017",
+    "clave": "start",
+    "nombre": "Iniciar examen",
+    "grupo": "Inicio",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "018",
+    "clave": "counter",
+    "nombre": "Número de pregunta de 20",
+    "grupo": "Pregunta",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "019",
+    "clave": "topic",
+    "nombre": "Tema de la pregunta",
+    "grupo": "Pregunta",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "020",
+    "clave": "score",
+    "nombre": "Aciertos acumulados",
+    "grupo": "Pregunta",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "021",
+    "clave": "progress",
+    "nombre": "Barra de progreso",
+    "grupo": "Pregunta",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "022",
+    "clave": "restart",
+    "nombre": "Reiniciar",
+    "grupo": "Pregunta",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "023",
+    "clave": "next",
+    "nombre": "Siguiente",
+    "grupo": "Pregunta",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "024",
+    "clave": "correct-feedback",
+    "nombre": "Aviso de respuesta correcta y explicación",
+    "grupo": "Respuesta",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "025",
+    "clave": "wrong-feedback",
+    "nombre": "Aviso de respuesta incorrecta y explicación",
+    "grupo": "Respuesta",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "026",
+    "clave": "disabled-options",
+    "nombre": "Opciones desactivadas después de responder",
+    "grupo": "Respuesta",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "027",
+    "clave": "show-results",
+    "nombre": "Ver resultados",
+    "grupo": "Última pregunta",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "028",
+    "clave": "final-score",
+    "nombre": "Aciertos finales de 20",
+    "grupo": "Resultados",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "029",
+    "clave": "final-percent",
+    "nombre": "Porcentaje final",
+    "grupo": "Resultados",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "030",
+    "clave": "perfect",
+    "nombre": "Calificación perfecta y mensaje",
+    "grupo": "Resultados",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "031",
+    "clave": "excellent",
+    "nombre": "Excelente resultado y mensaje",
+    "grupo": "Resultados",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "032",
+    "clave": "good",
+    "nombre": "Buen resultado y mensaje",
+    "grupo": "Resultados",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "033",
+    "clave": "review-needed",
+    "nombre": "Necesitas repasar y mensaje",
+    "grupo": "Resultados",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "034",
+    "clave": "result-name",
+    "nombre": "Nombre del alumno en el resultado",
+    "grupo": "Resultados",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "035",
+    "clave": "review",
+    "nombre": "Revisión de los 20 reactivos, respuestas y correcciones",
+    "grupo": "Resultados",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "036",
+    "clave": "retry-exam",
+    "nombre": "Volver a presentar",
+    "grupo": "Resultados",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "037",
+    "clave": "question-1",
+    "nombre": "Pregunta 1: De acuerdo con tus apuntes, ¿qué es la comunicación?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "038",
+    "clave": "option-1-1",
+    "nombre": "Pregunta 1, opción 1: El proceso mediante el cual las personas transmiten y reciben información, ideas o sentimientos.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "039",
+    "clave": "option-1-2",
+    "nombre": "Pregunta 1, opción 2: El proceso mediante el cual se ordenan los pasos y materiales para hacer un experimento.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "040",
+    "clave": "option-1-3",
+    "nombre": "Pregunta 1, opción 3: La forma en que defendemos nuestra opinión usando razones y una conclusión final.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "041",
+    "clave": "option-1-4",
+    "nombre": "Pregunta 1, opción 4: El mensaje corto escrito en una lámina de cartón para anunciar o llamar la atención.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "042",
+    "clave": "explanation-1",
+    "nombre": "Pregunta 1, explicación: La comunicación es el proceso mediante el cual las personas transmiten y reciben información, ideas o sentimientos.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "043",
+    "clave": "question-2",
+    "nombre": "Pregunta 2: ¿En cuál de las siguientes opciones están escritas correctamente todas las palabras de tu vocabulario?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "044",
+    "clave": "option-2-1",
+    "nombre": "Pregunta 2, opción 1: gallina, repollo, ovejilla, gusanillo, olla",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "045",
+    "clave": "option-2-2",
+    "nombre": "Pregunta 2, opción 2: gayina, repoyo, ovejiya, gusaniyo, oya",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "046",
+    "clave": "option-2-3",
+    "nombre": "Pregunta 2, opción 3: gallina, repoyo, ovejilla, gusaniyo, olla",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "047",
+    "clave": "option-2-4",
+    "nombre": "Pregunta 2, opción 4: gayina, repollo, ovejiya, gusanillo, oya",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "048",
+    "clave": "explanation-2",
+    "nombre": "Pregunta 2, explicación: Todas estas palabras de tu vocabulario se escriben con \"ll\": gallina, repollo, ovejilla, gusanillo y olla.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "049",
+    "clave": "question-3",
+    "nombre": "Pregunta 3: Selecciona el grupo donde las cinco palabras están escritas con la ortografía correcta:",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "050",
+    "clave": "option-3-1",
+    "nombre": "Pregunta 3, opción 1: lleno, llanto, pajarillo, llano, librillo",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "051",
+    "clave": "option-3-2",
+    "nombre": "Pregunta 3, opción 2: yeno, yanto, pajariyo, yano, libriyo",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "052",
+    "clave": "option-3-3",
+    "nombre": "Pregunta 3, opción 3: lleno, yanto, pajarillo, yano, librillo",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "053",
+    "clave": "option-3-4",
+    "nombre": "Pregunta 3, opción 4: yeno, llanto, pajariyo, llano, libriyo",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "054",
+    "clave": "explanation-3",
+    "nombre": "Pregunta 3, explicación: Las cinco palabras se escriben con \"ll\": lleno, llanto, pajarillo, llano y librillo.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "055",
+    "clave": "question-4",
+    "nombre": "Pregunta 4: Según tus apuntes, la letra S se utiliza en palabras terminadas en -oso y -osa cuando expresan una cualidad. ¿En qué opción están escritas correctamente las palabras de ejemplo de tu cuaderno?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "056",
+    "clave": "option-4-1",
+    "nombre": "Pregunta 4, opción 1: hermoso, famoso, cariñosa, hermosa",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "057",
+    "clave": "option-4-2",
+    "nombre": "Pregunta 4, opción 2: hermozo, famozo, cariñoza, hermoza",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "058",
+    "clave": "option-4-3",
+    "nombre": "Pregunta 4, opción 3: hermoso, famozo, cariñosa, hermoza",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "059",
+    "clave": "option-4-4",
+    "nombre": "Pregunta 4, opción 4: hermozo, famoso, cariñoza, hermosa",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "060",
+    "clave": "explanation-4",
+    "nombre": "Pregunta 4, explicación: Se escribe \"s\" en palabras terminadas en -oso y -osa que expresan cualidad: hermoso, famoso, cariñosa y hermosa.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "061",
+    "clave": "question-5",
+    "nombre": "Pregunta 5: De acuerdo con la regla de ortografía de la S para las terminaciones -ísimo e -ísima, ¿en cuál opción están bien escritas todas las palabras de tu cuaderno?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "062",
+    "clave": "option-5-1",
+    "nombre": "Pregunta 5, opción 1: buenísimo, altísimo, bellísima, grandísima",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "063",
+    "clave": "option-5-2",
+    "nombre": "Pregunta 5, opción 2: buenícimo, altícimo, bellícima, grandícima",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "064",
+    "clave": "option-5-3",
+    "nombre": "Pregunta 5, opción 3: buenizimo, altizimo, bellizima, grandizima",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "065",
+    "clave": "option-5-4",
+    "nombre": "Pregunta 5, opción 4: buenísimo, altícimo, bellísima, grandícima",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "066",
+    "clave": "explanation-5",
+    "nombre": "Pregunta 5, explicación: Se escribe \"s\" en las terminaciones -ísimo e -ísima: buenísimo, altísimo, bellísima y grandísima.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "067",
+    "clave": "question-6",
+    "nombre": "Pregunta 6: ¿Cuál de las siguientes opciones reúne únicamente tipos de instructivo anotados en tu cuaderno?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "068",
+    "clave": "option-6-1",
+    "nombre": "Pregunta 6, opción 1: Recetas de cocina, manuales de uso de objetos, instrucciones para realizar manualidades, reglas de juegos e indicaciones para actividades o experimentos.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "069",
+    "clave": "option-6-2",
+    "nombre": "Pregunta 6, opción 2: Recetas de cocina, cartel publicitario, manuales de uso de objetos y cartel informativo.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "070",
+    "clave": "option-6-3",
+    "nombre": "Pregunta 6, opción 3: Reglas de juegos, texto argumentativo, recetas de cocina y cartel reivindicativo.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "071",
+    "clave": "option-6-4",
+    "nombre": "Pregunta 6, opción 4: Manuales de uso de objetos, opinión, argumentos, conclusión e instrucciones para manualidades.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "072",
+    "clave": "explanation-6",
+    "nombre": "Pregunta 6, explicación: Los cinco tipos de instructivo son: recetas de cocina, manuales de uso de objetos, instrucciones para realizar manualidades, reglas de juegos e indicaciones para actividades o experimentos.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "073",
+    "clave": "question-7",
+    "nombre": "Pregunta 7: Según las características de un instructivo en tu cuaderno, ¿en qué modo se escriben los verbos para dar indicaciones?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "074",
+    "clave": "option-7-1",
+    "nombre": "Pregunta 7, opción 1: En modo imperativo.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "075",
+    "clave": "option-7-2",
+    "nombre": "Pregunta 7, opción 2: En modo indicativo.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "076",
+    "clave": "option-7-3",
+    "nombre": "Pregunta 7, opción 3: Únicamente en tiempo pasado.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "077",
+    "clave": "option-7-4",
+    "nombre": "Pregunta 7, opción 4: Con terminaciones -oso y -osa.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "078",
+    "clave": "explanation-7",
+    "nombre": "Pregunta 7, explicación: En un instructivo se utilizan verbos en modo imperativo para indicar las acciones a seguir.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "079",
+    "clave": "question-8",
+    "nombre": "Pregunta 8: ¿Cuál de los siguientes grupos corresponde a los conectores de orden que se utilizan en un instructivo?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "080",
+    "clave": "option-8-1",
+    "nombre": "Pregunta 8, opción 1: primero, en segundo lugar, luego, después, finalmente",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "081",
+    "clave": "option-8-2",
+    "nombre": "Pregunta 8, opción 2: opinión, argumentos, conclusión, pausa, ritmo",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "082",
+    "clave": "option-8-3",
+    "nombre": "Pregunta 8, opción 3: pasado, presente, futuro, infinitivo, imperativo",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "083",
+    "clave": "option-8-4",
+    "nombre": "Pregunta 8, opción 4: hermoso, famoso, cariñosa, buenísimo, altísimo",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "084",
+    "clave": "explanation-8",
+    "nombre": "Pregunta 8, explicación: Los conectores de orden son: primero, en segundo lugar, luego, después, finalmente.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "085",
+    "clave": "question-9",
+    "nombre": "Pregunta 9: En un instructivo, ¿qué elementos forman parte del apoyo visual y gráfico?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "086",
+    "clave": "option-9-1",
+    "nombre": "Pregunta 9, opción 1: Números, viñetas, guiones, diagramas, ilustraciones o fotografías.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "087",
+    "clave": "option-9-2",
+    "nombre": "Pregunta 9, opción 2: Pausa, entonación, ritmo y claridad al hablar.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "088",
+    "clave": "option-9-3",
+    "nombre": "Pregunta 9, opción 3: Opinión, argumentos y conclusión final.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "089",
+    "clave": "option-9-4",
+    "nombre": "Pregunta 9, opción 4: Sufijos derivados con terminación en Z.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "090",
+    "clave": "explanation-9",
+    "nombre": "Pregunta 9, explicación: El apoyo visual y gráfico incluye números, viñetas, guiones, diagramas, ilustraciones o fotografías.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "091",
+    "clave": "question-10",
+    "nombre": "Pregunta 10: De acuerdo con tus apuntes, ¿qué son los numerales para ordenar procedimientos?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "092",
+    "clave": "option-10-1",
+    "nombre": "Pregunta 10, opción 1: Números que permiten indicar la secuencia en la que deben realizarse distintas acciones para lograr un objetivo.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "093",
+    "clave": "option-10-2",
+    "nombre": "Pregunta 10, opción 2: Números que sirven para contar cuántas palabras tiene un cartel informativo.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "094",
+    "clave": "option-10-3",
+    "nombre": "Pregunta 10, opción 3: Palabras que indican si una acción ocurrió en el pasado, presente o futuro.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "095",
+    "clave": "option-10-4",
+    "nombre": "Pregunta 10, opción 4: Signos que indican cuándo debemos hacer una pausa breve al leer en voz alta.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "096",
+    "clave": "explanation-10",
+    "nombre": "Pregunta 10, explicación: Los numerales para ordenar procedimientos son números que permiten indicar la secuencia en la que deben realizarse distintas acciones para lograr un objetivo.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "097",
+    "clave": "question-11",
+    "nombre": "Pregunta 11: De acuerdo con tus apuntes sobre los sufijos con Z (-ez, -anza, -azo, -eza), ¿en qué opción están escritas correctamente las cuatro palabras derivadas de tu cuaderno?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "098",
+    "clave": "option-11-1",
+    "nombre": "Pregunta 11, opción 1: Martínez, alabaranza, balónazo, nobleza",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "099",
+    "clave": "option-11-2",
+    "nombre": "Pregunta 11, opción 2: Martínes, alabaransa, balónaso, noblesa",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "100",
+    "clave": "option-11-3",
+    "nombre": "Pregunta 11, opción 3: Martínez, alabaransa, balónazo, noblesa",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "101",
+    "clave": "option-11-4",
+    "nombre": "Pregunta 11, opción 4: Martínes, alabaranza, balónaso, nobleza",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "102",
+    "clave": "explanation-11",
+    "nombre": "Pregunta 11, explicación: Los sufijos derivados se escriben con Z: Martínez (-ez), alabaranza (-anza), balónazo (-azo) y nobleza (-eza).",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "103",
+    "clave": "question-12",
+    "nombre": "Pregunta 12: Según tus apuntes, ¿qué son los verbos en infinitivo?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "104",
+    "clave": "option-12-1",
+    "nombre": "Pregunta 12, opción 1: Los verbos que expresan una acción sin indicar quién la realiza ni cuándo sucede.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "105",
+    "clave": "option-12-2",
+    "nombre": "Pregunta 12, opción 2: Los verbos conjugados que expresan hechos reales del pasado, presente o futuro.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "106",
+    "clave": "option-12-3",
+    "nombre": "Pregunta 12, opción 3: Los verbos que se usan exclusivamente para dar órdenes en un instructivo.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "107",
+    "clave": "option-12-4",
+    "nombre": "Pregunta 12, opción 4: Las palabras que expresan una cualidad y terminan en -oso o -osa.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "108",
+    "clave": "explanation-12",
+    "nombre": "Pregunta 12, explicación: Los verbos en infinitivo expresan una acción sin indicar quién la realiza ni cuándo sucede.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "109",
+    "clave": "question-13",
+    "nombre": "Pregunta 13: ¿Cómo se reconocen los verbos en infinitivo y cuáles son los ejemplos de tu cuaderno?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "110",
+    "clave": "option-13-1",
+    "nombre": "Pregunta 13, opción 1: Terminan en -ar, -er, -ir (como cantar, comer, vivir).",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "111",
+    "clave": "option-13-2",
+    "nombre": "Pregunta 13, opción 2: Terminan en -é, -o, -aré (como jugué, juego, jugaré).",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "112",
+    "clave": "option-13-3",
+    "nombre": "Pregunta 13, opción 3: Terminan en -ez, -anza, -azo (como Martínez, alabaranza, balónazo).",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "113",
+    "clave": "option-13-4",
+    "nombre": "Pregunta 13, opción 4: Terminan en -oso, -osa, -ísimo (como hermoso, cariñosa, buenísimo).",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "114",
+    "clave": "explanation-13",
+    "nombre": "Pregunta 13, explicación: Se reconocen porque terminan en -ar (cantar), -er (comer) e -ir (vivir).",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "115",
+    "clave": "question-14",
+    "nombre": "Pregunta 14: ¿Qué expresan los verbos en modo indicativo de acuerdo con tus apuntes?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "116",
+    "clave": "option-14-1",
+    "nombre": "Pregunta 14, opción 1: Acciones, situaciones o hechos reales, ya sean del pasado, presente o futuro.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "117",
+    "clave": "option-14-2",
+    "nombre": "Pregunta 14, opción 2: Acciones sin indicar quién las realiza ni en qué momento ocurren.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "118",
+    "clave": "option-14-3",
+    "nombre": "Pregunta 14, opción 3: Únicamente órdenes directas para seguir una receta o manual.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "119",
+    "clave": "option-14-4",
+    "nombre": "Pregunta 14, opción 4: La entonación y el ritmo con los que leemos un texto.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "120",
+    "clave": "explanation-14",
+    "nombre": "Pregunta 14, explicación: Los verbos en modo indicativo son verbos conjugados que expresan acciones, situaciones o hechos reales del pasado, presente o futuro.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "121",
+    "clave": "question-15",
+    "nombre": "Pregunta 15: En la tabla del verbo en modo indicativo de tu cuaderno, ¿qué ejemplo corresponde a cada tiempo verbal?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "122",
+    "clave": "option-15-1",
+    "nombre": "Pregunta 15, opción 1: Pasado: Yo jugué / Presente: Yo juego / Futuro: Yo jugaré",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "123",
+    "clave": "option-15-2",
+    "nombre": "Pregunta 15, opción 2: Pasado: Yo juego / Presente: Yo jugaré / Futuro: Yo jugué",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "124",
+    "clave": "option-15-3",
+    "nombre": "Pregunta 15, opción 3: Pasado: Yo jugaré / Presente: Yo jugué / Futuro: Yo juego",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "125",
+    "clave": "option-15-4",
+    "nombre": "Pregunta 15, opción 4: Pasado: cantar / Presente: comer / Futuro: vivir",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "126",
+    "clave": "explanation-15",
+    "nombre": "Pregunta 15, explicación: En modo indicativo: Pasado = Yo jugué, Presente = Yo juego, Futuro = Yo jugaré.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "127",
+    "clave": "question-16",
+    "nombre": "Pregunta 16: ¿Cuáles son las tres partes de un texto argumentativo y qué función tiene cada una según tus apuntes?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "128",
+    "clave": "option-16-1",
+    "nombre": "Pregunta 16, opción 1: 1. Opinión (lo que pensamos), 2. Argumentos (razones para defenderla) y 3. Conclusión (idea final que la resume).",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "129",
+    "clave": "option-16-2",
+    "nombre": "Pregunta 16, opción 2: 1. Opinión (idea final), 2. Argumentos (lo que pensamos) y 3. Conclusión (razones para defenderla).",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "130",
+    "clave": "option-16-3",
+    "nombre": "Pregunta 16, opción 3: 1. Pausa (separar ideas), 2. Entonación (subir o bajar la voz) y 3. Ritmo (velocidad al hablar).",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "131",
+    "clave": "option-16-4",
+    "nombre": "Pregunta 16, opción 4: 1. Publicitario (vender), 2. Informativo (avisar) y 3. Reivindicativo (exigir un derecho).",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "132",
+    "clave": "explanation-16",
+    "nombre": "Pregunta 16, explicación: Las partes del texto argumentativo son: 1. Opinión (lo que pensamos), 2. Argumentos (razones para defenderla) y 3. Conclusión (idea final que resume nuestra opinión).",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "133",
+    "clave": "question-17",
+    "nombre": "Pregunta 17: Al hablar o leer en una argumentación, ¿qué diferencia hay entre pausa y entonación?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "134",
+    "clave": "option-17-1",
+    "nombre": "Pregunta 17, opción 1: La pausa detiene brevemente la voz para separar ideas; la entonación sube o baja la voz para expresar emociones, preguntas o dar importancia.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "135",
+    "clave": "option-17-2",
+    "nombre": "Pregunta 17, opción 2: La pausa es la velocidad con la que hablamos; la entonación es pronunciar las palabras sin omitir sonidos.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "136",
+    "clave": "option-17-3",
+    "nombre": "Pregunta 17, opción 3: La pausa sirve para expresar emociones y preguntas; la entonación sirve para detener la voz al final del texto.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "137",
+    "clave": "option-17-4",
+    "nombre": "Pregunta 17, opción 4: La pausa es el volumen adecuado al hablar; la entonación es la idea final que resume nuestra opinión.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "138",
+    "clave": "explanation-17",
+    "nombre": "Pregunta 17, explicación: La pausa es detener brevemente la voz para separar ideas; la entonación es subir o bajar la voz para expresar emociones, preguntas o dar importancia.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "139",
+    "clave": "question-18",
+    "nombre": "Pregunta 18: En una argumentación, ¿en qué consisten el ritmo y la claridad?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "140",
+    "clave": "option-18-1",
+    "nombre": "Pregunta 18, opción 1: Ritmo es hablar a una velocidad adecuada (ni muy rápido ni muy lento); claridad es pronunciar correctamente y con buen volumen.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "141",
+    "clave": "option-18-2",
+    "nombre": "Pregunta 18, opción 2: Ritmo es detener brevemente la voz para separar ideas; claridad es subir y bajar la voz en las preguntas.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "142",
+    "clave": "option-18-3",
+    "nombre": "Pregunta 18, opción 3: Ritmo es dar razones para defender una idea; claridad es escribir conectores como primero, luego y finalmente.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "143",
+    "clave": "option-18-4",
+    "nombre": "Pregunta 18, opción 4: Ritmo es hablar lo más rápido posible; claridad es usar palabras cortas dentro de un cartel.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "144",
+    "clave": "explanation-18",
+    "nombre": "Pregunta 18, explicación: Ritmo es la velocidad adecuada al hablar (sin ir muy rápido ni muy lento); claridad es pronunciar correctamente con volumen adecuado.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "145",
+    "clave": "question-19",
+    "nombre": "Pregunta 19: De acuerdo con tus apuntes, ¿qué es un cartel?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "146",
+    "clave": "option-19-1",
+    "nombre": "Pregunta 19, opción 1: Una lámina de papel, cartón u otro material con dibujos, imágenes y palabras cortas que sirve para dar un mensaje o llamar la atención sobre algo.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "147",
+    "clave": "option-19-2",
+    "nombre": "Pregunta 19, opción 2: Un texto con pasos ordenados mediante números para realizar una manualidad o experimento.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "148",
+    "clave": "option-19-3",
+    "nombre": "Pregunta 19, opción 3: Un escrito largo donde se exponen opiniones, argumentos y una conclusión.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "149",
+    "clave": "option-19-4",
+    "nombre": "Pregunta 19, opción 4: Una lista de palabras derivadas que terminan con las letras S o Z.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "150",
+    "clave": "explanation-19",
+    "nombre": "Pregunta 19, explicación: Un cartel es una lámina de papel, cartón u otro material con dibujos, imágenes y palabras cortas que sirve para dar un mensaje o llamar la atención sobre algo.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "151",
+    "clave": "question-20",
+    "nombre": "Pregunta 20: ¿Cuáles son los tres tipos de cartel ilustrados en tu cuaderno?",
+    "grupo": "Preguntas",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "152",
+    "clave": "option-20-1",
+    "nombre": "Pregunta 20, opción 1: Publicitario, informativo y reivindicativo.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": true
+  },
+  {
+    "numero": "153",
+    "clave": "option-20-2",
+    "nombre": "Pregunta 20, opción 2: Instructivo, argumentativo y narrativo.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "154",
+    "clave": "option-20-3",
+    "nombre": "Pregunta 20, opción 3: Receta, manual y experimento.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "155",
+    "clave": "option-20-4",
+    "nombre": "Pregunta 20, opción 4: Pasado, presente y futuro.",
+    "grupo": "Opciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla",
+    "correcta": false
+  },
+  {
+    "numero": "156",
+    "clave": "explanation-20",
+    "nombre": "Pregunta 20, explicación: Los tres tipos de cartel ilustrados en tus apuntes son: Publicitario, Informativo y Reivindicativo.",
+    "grupo": "Explicaciones",
+    "pantalla": "Examen",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "157",
+    "clave": "brand",
+    "nombre": "Mis cursos y MVH",
+    "grupo": "Encabezado",
+    "pantalla": "Biblioteca",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "158",
+    "clave": "partner",
+    "nombre": "Enlace Cursos MV²",
+    "grupo": "Encabezado",
+    "pantalla": "Biblioteca",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "159",
+    "clave": "library-title",
+    "nombre": "Título Cursos y exámenes",
+    "grupo": "Inicio",
+    "pantalla": "Biblioteca",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "160",
+    "clave": "library-intro",
+    "nombre": "Elige un tema y empieza a explorar",
+    "grupo": "Inicio",
+    "pantalla": "Biblioteca",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "161",
+    "clave": "catalog",
+    "nombre": "Tarjetas automáticas de archivos HTML y sus nombres",
+    "grupo": "Catálogo",
+    "pantalla": "Biblioteca",
+    "dato": "Recibe el catálogo generado durante la publicación en GitHub Pages"
+  },
+  {
+    "numero": "162",
+    "clave": "search",
+    "nombre": "Buscar curso o examen",
+    "grupo": "Catálogo",
+    "pantalla": "Biblioteca",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "163",
+    "clave": "open",
+    "nombre": "Abrir cada curso o examen",
+    "grupo": "Catálogo",
+    "pantalla": "Biblioteca",
+    "dato": "Solicita y recibe el archivo HTML publicado"
+  },
+  {
+    "numero": "164",
+    "clave": "loading",
+    "nombre": "Cargando cursos...",
+    "grupo": "Estados",
+    "pantalla": "Biblioteca",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "165",
+    "clave": "empty-search",
+    "nombre": "Sin resultados para esta búsqueda.",
+    "grupo": "Estados",
+    "pantalla": "Biblioteca",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "166",
+    "clave": "empty-catalog",
+    "nombre": "Todavía no hay cursos ni exámenes.",
+    "grupo": "Estados",
+    "pantalla": "Biblioteca",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "167",
+    "clave": "error",
+    "nombre": "No se pudieron cargar los cursos. Revisa tu conexión e inténtalo de nuevo.",
+    "grupo": "Estados",
+    "pantalla": "Biblioteca",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "168",
+    "clave": "retry-catalog",
+    "nombre": "Volver a intentar",
+    "grupo": "Estados",
+    "pantalla": "Biblioteca",
+    "dato": "Vuelve a solicitar el catálogo al servidor"
+  },
+  {
+    "numero": "169",
+    "clave": "footer",
+    "nombre": "Hecho para aprender MVH",
+    "grupo": "Pie de página",
+    "pantalla": "Biblioteca",
+    "dato": "sólo pantalla"
+  },
+  {
+    "numero": "170",
+    "clave": "automatic-cover",
+    "nombre": "Portada automática de colores y formas para cada archivo",
+    "grupo": "Catálogo",
+    "pantalla": "Biblioteca",
+    "dato": "sólo pantalla"
+  }
+]

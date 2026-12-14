@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Examen Completo de Lenguajes</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --primary: #1e40af;
+      --primary-light: #3b82f6;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background: #e2e8f0;
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+    }
+
+    .app {
+      background: var(--card);
+      width: 100%;
+      max-width: 780px;
+      border-radius: 16px;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .header {
+      background: var(--primary);
+      color: white;
+      padding: 20px 24px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 1.45rem;
+      margin-bottom: 4px;
+      letter-spacing: 0.3px;
+    }
+
+    .header p {
+      font-size: 0.92rem;
+      opacity: 0.9;
+    }
+
+    .content {
+      padding: 24px;
+    }
+
+    .screen {
+      display: none;
+    }
+
+    .screen.active {
+      display: block;
+    }
+
+    .intro-box {
+      text-align: center;
+    }
+
+    .intro-box h2 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+
+    .intro-box p {
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+
+    .preview-warning {
+      background: #fef3c7;
+      border: 1px solid #f59e0b;
+      color: #92400e;
+      padding: 12px 14px;
+      border-radius: 10px;
+      margin-bottom: 16px;
+      font-size: 0.9rem;
+      text-align: left;
+      line-height: 1.45;
+    }
+
+    .topics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 8px;
+      text-align: left;
+      margin-bottom: 20px;
+      background: #f8fafc;
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+      font-size: 0.88rem;
+    }
+
+    .topics-grid div::before {
+      content: "▪ ";
+      color: var(--primary);
+      font-weight: bold;
+    }
+
+    .name-input {
+      width: 100%;
+      max-width: 360px;
+      padding: 11px 14px;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      font-size: 1rem;
+      margin-bottom: 16px;
+      outline: none;
+      text-align: center;
+      -webkit-appearance: none;
+    }
+
+    .name-input:focus {
+      border-color: var(--primary);
+    }
+
+    .btn {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 13px 28px;
+      font-size: 1rem;
+      font-weight: 700;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.15s;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-appearance: none;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+
+    .btn-secondary {
+      background: #e2e8f0;
+      color: var(--text);
+    }
+
+    .btn-secondary:hover {
+      background: #cbd5e1;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .badge {
+      background: #dbeafe;
+      color: var(--primary);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+    }
+
+    .progress-wrap {
+      width: 100%;
+      height: 8px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      background: var(--primary-light);
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .question-text {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      line-height: 1.45;
+    }
+
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .option-btn {
+      text-align: left;
+      padding: 13px 16px;
+      border: 2px solid #e2e8f0;
+      border-radius: 10px;
+      background: #f8fafc;
+      font-size: 0.98rem;
+      cursor: pointer;
+      transition: all 0.12s;
+      color: var(--text);
+      font-weight: 500;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-appearance: none;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--primary-light);
+      background: #eff6ff;
+    }
+
+    .option-btn.correct {
+      background: var(--success-bg);
+      border-color: var(--success);
+      color: #14532d;
+      font-weight: 700;
+    }
+
+    .option-btn.wrong {
+      background: var(--danger-bg);
+      border-color: var(--danger);
+      color: #7f1d1d;
+    }
+
+    .option-btn:disabled {
+      cursor: default;
+    }
+
+    .feedback {
+      display: none;
+      padding: 13px 15px;
+      border-radius: 10px;
+      margin-bottom: 16px;
+      font-size: 0.94rem;
+      line-height: 1.45;
+    }
+
+    .feedback.ok {
+      display: block;
+      background: var(--success-bg);
+      color: #14532d;
+      border: 1px solid #86efac;
+    }
+
+    .feedback.bad {
+      display: block;
+      background: var(--danger-bg);
+      color: #7f1d1d;
+      border: 1px solid #fca5a5;
+    }
+
+    .nav-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .score-circle {
+      width: 124px;
+      height: 124px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto 14px;
+    }
+
+    .score-circle span {
+      font-size: 1.85rem;
+      font-weight: 800;
+    }
+
+    .score-circle small {
+      font-size: 0.85rem;
+      opacity: 0.9;
+    }
+
+    .review-list {
+      margin-top: 18px;
+      text-align: left;
+      max-height: 360px;
+      overflow-y: auto;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 14px;
+    }
+
+    .review-item {
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+      background: #f8fafc;
+      border-left: 4px solid var(--border);
+    }
+
+    .review-item.ok {
+      border-left-color: var(--success);
+    }
+
+    .review-item.bad {
+      border-left-color: var(--danger);
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <h1>Examen Completo de Lenguajes</h1>
+      <p>Evaluación integral • 20 reactivos de los 12 temas del cuaderno</p>
+    </div>
+
+    <div class="content">
+      <div id="start-screen" class="screen active">
+        <div class="intro-box">
+          <h2>Instrucciones</h2>
+          <p>Este examen contiene 20 preguntas de opción múltiple sin pistas, cubriendo todos los temas, definiciones y reglas de ortografía de tus 12 hojas de apuntes.</p>
+
+          <div id="preview-warning" class="preview-warning">
+            <strong>¿Abres este archivo desde iPhone (WhatsApp o Archivos)?</strong><br/>
+            iPhone bloquea los botones en la vista previa de archivos. Para que el examen funcione, toca el ícono de <strong>Compartir</strong> (cuadro con flecha hacia arriba) y selecciona <strong>"Abrir en Safari"</strong> o <strong>"Chrome"</strong>.
+          </div>
+
+          <div class="topics-grid">
+            <div>1. La comunicación</div>
+            <div>2. Vocabulario con "ll"</div>
+            <div>3. Ortografía S (-oso, -osa, -ísimo, -ísima)</div>
+            <div>4. Tipos de instructivo</div>
+            <div>5. Sufijos con Z (-ez, -anza, -azo, -eza)</div>
+            <div>6. Numerales para ordenar</div>
+            <div>7. Partes de texto argumentativo</div>
+            <div>8. Elementos de una argumentación</div>
+            <div>9. Verbo modo indicativo</div>
+            <div>10. Características de un instructivo</div>
+            <div>11. El cartel y sus tipos</div>
+            <div>12. Verbo infinitivo</div>
+          </div>
+          <input type="text" id="student-name" class="name-input" placeholder="Nombre del alumno (opcional)" />
+          <br />
+          <button type="button" class="btn" id="start-btn" onclick="startQuiz()">Iniciar examen</button>
+        </div>
+      </div>
+
+      <div id="quiz-screen" class="screen">
+        <div class="top-bar">
+          <span id="q-counter">Pregunta 1 de 20</span>
+          <span class="badge" id="q-topic">Tema</span>
+          <span id="score-live">Aciertos: 0</span>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+
+        <div class="question-text" id="question-text"></div>
+        <div class="options" id="options-container"></div>
+        <div class="feedback" id="feedback-box"></div>
+
+        <div class="nav-actions">
+          <button type="button" class="btn btn-secondary" id="restart-btn" onclick="restartQuiz()">Reiniciar</button>
+          <button type="button" class="btn" id="next-btn" onclick="nextQuestion()" style="display:none;">Siguiente</button>
+        </div>
+      </div>
+
+      <div id="result-screen" class="screen">
+        <div class="intro-box">
+          <div class="score-circle">
+            <span id="final-score">0/20</span>
+            <small id="final-percent">0%</small>
+          </div>
+          <h2 id="result-title">Resultados del examen</h2>
+          <p id="result-msg"></p>
+          <button type="button" class="btn" id="retry-btn" onclick="restartQuiz()">Volver a presentar</button>
+          <div class="review-list" id="review-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      var warn = document.getElementById('preview-warning');
+      if (warn) {
+        warn.style.display = 'none';
+      }
+    })();
+
+    const questions = [
+  {
+    "topic": "La comunicación",
+    "question": "De acuerdo con tus apuntes, ¿qué es la comunicación?",
+    "options": [
+      "El proceso mediante el cual las personas transmiten y reciben información, ideas o sentimientos.",
+      "El proceso mediante el cual se ordenan los pasos y materiales para hacer un experimento.",
+      "La forma en que defendemos nuestra opinión usando razones y una conclusión final.",
+      "El mensaje corto escrito en una lámina de cartón para anunciar o llamar la atención."
+    ],
+    "answer": 0,
+    "explanation": "La comunicación es el proceso mediante el cual las personas transmiten y reciben información, ideas o sentimientos."
+  },
+  {
+    "topic": "Vocabulario con \"ll\"",
+    "question": "¿En cuál de las siguientes opciones están escritas correctamente todas las palabras de tu vocabulario?",
+    "options": [
+      "gallina, repollo, ovejilla, gusanillo, olla",
+      "gayina, repoyo, ovejiya, gusaniyo, oya",
+      "gallina, repoyo, ovejilla, gusaniyo, olla",
+      "gayina, repollo, ovejiya, gusanillo, oya"
+    ],
+    "answer": 0,
+    "explanation": "Todas estas palabras de tu vocabulario se escriben con \"ll\": gallina, repollo, ovejilla, gusanillo y olla."
+  },
+  {
+    "topic": "Vocabulario con \"ll\"",
+    "question": "Selecciona el grupo donde las cinco palabras están escritas con la ortografía correcta:",
+    "options": [
+      "lleno, llanto, pajarillo, llano, librillo",
+      "yeno, yanto, pajariyo, yano, libriyo",
+      "lleno, yanto, pajarillo, yano, librillo",
+      "yeno, llanto, pajariyo, llano, libriyo"
+    ],
+    "answer": 0,
+    "explanation": "Las cinco palabras se escriben con \"ll\": lleno, llanto, pajarillo, llano y librillo."
+  },
+  {
+    "topic": "Ortografía S (-oso, -osa)",
+    "question": "Según tus apuntes, la letra S se utiliza en palabras terminadas en -oso y -osa cuando expresan una cualidad. ¿En qué opción están escritas correctamente las palabras de ejemplo de tu cuaderno?",
+    "options": [
+      "hermoso, famoso, cariñosa, hermosa",
+      "hermozo, famozo, cariñoza, hermoza",
+      "hermoso, famozo, cariñosa, hermoza",
+      "hermozo, famoso, cariñoza, hermosa"
+    ],
+    "answer": 0,
+    "explanation": "Se escribe \"s\" en palabras terminadas en -oso y -osa que expresan cualidad: hermoso, famoso, cariñosa y hermosa."
+  },
+  {
+    "topic": "Ortografía S (-ísimo, -ísima)",
+    "question": "De acuerdo con la regla de ortografía de la S para las terminaciones -ísimo e -ísima, ¿en cuál opción están bien escritas todas las palabras de tu cuaderno?",
+    "options": [
+      "buenísimo, altísimo, bellísima, grandísima",
+      "buenícimo, altícimo, bellícima, grandícima",
+      "buenizimo, altizimo, bellizima, grandizima",
+      "buenísimo, altícimo, bellísima, grandícima"
+    ],
+    "answer": 0,
+    "explanation": "Se escribe \"s\" en las terminaciones -ísimo e -ísima: buenísimo, altísimo, bellísima y grandísima."
+  },
+  {
+    "topic": "Tipos de instructivo",
+    "question": "¿Cuál de las siguientes opciones reúne únicamente tipos de instructivo anotados en tu cuaderno?",
+    "options": [
+      "Recetas de cocina, manuales de uso de objetos, instrucciones para realizar manualidades, reglas de juegos e indicaciones para actividades o experimentos.",
+      "Recetas de cocina, cartel publicitario, manuales de uso de objetos y cartel informativo.",
+      "Reglas de juegos, texto argumentativo, recetas de cocina y cartel reivindicativo.",
+      "Manuales de uso de objetos, opinión, argumentos, conclusión e instrucciones para manualidades."
+    ],
+    "answer": 0,
+    "explanation": "Los cinco tipos de instructivo son: recetas de cocina, manuales de uso de objetos, instrucciones para realizar manualidades, reglas de juegos e indicaciones para actividades o experimentos."
+  },
+  {
+    "topic": "Características de un instructivo",
+    "question": "Según las características de un instructivo en tu cuaderno, ¿en qué modo se escriben los verbos para dar indicaciones?",
+    "options": [
+      "En modo imperativo.",
+      "En modo indicativo.",
+      "Únicamente en tiempo pasado.",
+      "Con terminaciones -oso y -osa."
+    ],
+    "answer": 0,
+    "explanation": "En un instructivo se utilizan verbos en modo imperativo para indicar las acciones a seguir."
+  },
+  {
+    "topic": "Características de un instructivo",
+    "question": "¿Cuál de los siguientes grupos corresponde a los conectores de orden que se utilizan en un instructivo?",
+    "options": [
+      "primero, en segundo lugar, luego, después, finalmente",
+      "opinión, argumentos, conclusión, pausa, ritmo",
+      "pasado, presente, futuro, infinitivo, imperativo",
+      "hermoso, famoso, cariñosa, buenísimo, altísimo"
+    ],
+    "answer": 0,
+    "explanation": "Los conectores de orden son: primero, en segundo lugar, luego, después, finalmente."
+  },
+  {
+    "topic": "Características de un instructivo",
+    "question": "En un instructivo, ¿qué elementos forman parte del apoyo visual y gráfico?",
+    "options": [
+      "Números, viñetas, guiones, diagramas, ilustraciones o fotografías.",
+      "Pausa, entonación, ritmo y claridad al hablar.",
+      "Opinión, argumentos y conclusión final.",
+      "Sufijos derivados con terminación en Z."
+    ],
+    "answer": 0,
+    "explanation": "El apoyo visual y gráfico incluye números, viñetas, guiones, diagramas, ilustraciones o fotografías."
+  },
+  {
+    "topic": "Numerales para ordenar",
+    "question": "De acuerdo con tus apuntes, ¿qué son los numerales para ordenar procedimientos?",
+    "options": [
+      "Números que permiten indicar la secuencia en la que deben realizarse distintas acciones para lograr un objetivo.",
+      "Números que sirven para contar cuántas palabras tiene un cartel informativo.",
+      "Palabras que indican si una acción ocurrió en el pasado, presente o futuro.",
+      "Signos que indican cuándo debemos hacer una pausa breve al leer en voz alta."
+    ],
+    "answer": 0,
+    "explanation": "Los numerales para ordenar procedimientos son números que permiten indicar la secuencia en la que deben realizarse distintas acciones para lograr un objetivo."
+  },
+  {
+    "topic": "Sufijos con Z",
+    "question": "De acuerdo con tus apuntes sobre los sufijos con Z (-ez, -anza, -azo, -eza), ¿en qué opción están escritas correctamente las cuatro palabras derivadas de tu cuaderno?",
+    "options": [
+      "Martínez, alabaranza, balónazo, nobleza",
+      "Martínes, alabaransa, balónaso, noblesa",
+      "Martínez, alabaransa, balónazo, noblesa",
+      "Martínes, alabaranza, balónaso, nobleza"
+    ],
+    "answer": 0,
+    "explanation": "Los sufijos derivados se escriben con Z: Martínez (-ez), alabaranza (-anza), balónazo (-azo) y nobleza (-eza)."
+  },
+  {
+    "topic": "Verbo infinitivo",
+    "question": "Según tus apuntes, ¿qué son los verbos en infinitivo?",
+    "options": [
+      "Los verbos que expresan una acción sin indicar quién la realiza ni cuándo sucede.",
+      "Los verbos conjugados que expresan hechos reales del pasado, presente o futuro.",
+      "Los verbos que se usan exclusivamente para dar órdenes en un instructivo.",
+      "Las palabras que expresan una cualidad y terminan en -oso o -osa."
+    ],
+    "answer": 0,
+    "explanation": "Los verbos en infinitivo expresan una acción sin indicar quién la realiza ni cuándo sucede."
+  },
+  {
+    "topic": "Verbo infinitivo",
+    "question": "¿Cómo se reconocen los verbos en infinitivo y cuáles son los ejemplos de tu cuaderno?",
+    "options": [
+      "Terminan en -ar, -er, -ir (como cantar, comer, vivir).",
+      "Terminan en -é, -o, -aré (como jugué, juego, jugaré).",
+      "Terminan en -ez, -anza, -azo (como Martínez, alabaranza, balónazo).",
+      "Terminan en -oso, -osa, -ísimo (como hermoso, cariñosa, buenísimo)."
+    ],
+    "answer": 0,
+    "explanation": "Se reconocen porque terminan en -ar (cantar), -er (comer) e -ir (vivir)."
+  },
+  {
+    "topic": "Verbo modo indicativo",
+    "question": "¿Qué expresan los verbos en modo indicativo de acuerdo con tus apuntes?",
+    "options": [
+      "Acciones, situaciones o hechos reales, ya sean del pasado, presente o futuro.",
+      "Acciones sin indicar quién las realiza ni en qué momento ocurren.",
+      "Únicamente órdenes directas para seguir una receta o manual.",
+      "La entonación y el ritmo con los que leemos un texto."
+    ],
+    "answer": 0,
+    "explanation": "Los verbos en modo indicativo son verbos conjugados que expresan acciones, situaciones o hechos reales del pasado, presente o futuro."
+  },
+  {
+    "topic": "Verbo modo indicativo",
+    "question": "En la tabla del verbo en modo indicativo de tu cuaderno, ¿qué ejemplo corresponde a cada tiempo verbal?",
+    "options": [
+      "Pasado: Yo jugué / Presente: Yo juego / Futuro: Yo jugaré",
+      "Pasado: Yo juego / Presente: Yo jugaré / Futuro: Yo jugué",
+      "Pasado: Yo jugaré / Presente: Yo jugué / Futuro: Yo juego",
+      "Pasado: cantar / Presente: comer / Futuro: vivir"
+    ],
+    "answer": 0,
+    "explanation": "En modo indicativo: Pasado = Yo jugué, Presente = Yo juego, Futuro = Yo jugaré."
+  },
+  {
+    "topic": "Partes de texto argumentativo",
+    "question": "¿Cuáles son las tres partes de un texto argumentativo y qué función tiene cada una según tus apuntes?",
+    "options": [
+      "1. Opinión (lo que pensamos), 2. Argumentos (razones para defenderla) y 3. Conclusión (idea final que la resume).",
+      "1. Opinión (idea final), 2. Argumentos (lo que pensamos) y 3. Conclusión (razones para defenderla).",
+      "1. Pausa (separar ideas), 2. Entonación (subir o bajar la voz) y 3. Ritmo (velocidad al hablar).",
+      "1. Publicitario (vender), 2. Informativo (avisar) y 3. Reivindicativo (exigir un derecho)."
+    ],
+    "answer": 0,
+    "explanation": "Las partes del texto argumentativo son: 1. Opinión (lo que pensamos), 2. Argumentos (razones para defenderla) y 3. Conclusión (idea final que resume nuestra opinión)."
+  },
+  {
+    "topic": "Elementos de una argumentación",
+    "question": "Al hablar o leer en una argumentación, ¿qué diferencia hay entre pausa y entonación?",
+    "options": [
+      "La pausa detiene brevemente la voz para separar ideas; la entonación sube o baja la voz para expresar emociones, preguntas o dar importancia.",
+      "La pausa es la velocidad con la que hablamos; la entonación es pronunciar las palabras sin omitir sonidos.",
+      "La pausa sirve para expresar emociones y preguntas; la entonación sirve para detener la voz al final del texto.",
+      "La pausa es el volumen adecuado al hablar; la entonación es la idea final que resume nuestra opinión."
+    ],
+    "answer": 0,
+    "explanation": "La pausa es detener brevemente la voz para separar ideas; la entonación es subir o bajar la voz para expresar emociones, preguntas o dar importancia."
+  },
+  {
+    "topic": "Elementos de una argumentación",
+    "question": "En una argumentación, ¿en qué consisten el ritmo y la claridad?",
+    "options": [
+      "Ritmo es hablar a una velocidad adecuada (ni muy rápido ni muy lento); claridad es pronunciar correctamente y con buen volumen.",
+      "Ritmo es detener brevemente la voz para separar ideas; claridad es subir y bajar la voz en las preguntas.",
+      "Ritmo es dar razones para defender una idea; claridad es escribir conectores como primero, luego y finalmente.",
+      "Ritmo es hablar lo más rápido posible; claridad es usar palabras cortas dentro de un cartel."
+    ],
+    "answer": 0,
+    "explanation": "Ritmo es la velocidad adecuada al hablar (sin ir muy rápido ni muy lento); claridad es pronunciar correctamente con volumen adecuado."
+  },
+  {
+    "topic": "El cartel",
+    "question": "De acuerdo con tus apuntes, ¿qué es un cartel?",
+    "options": [
+      "Una lámina de papel, cartón u otro material con dibujos, imágenes y palabras cortas que sirve para dar un mensaje o llamar la atención sobre algo.",
+      "Un texto con pasos ordenados mediante números para realizar una manualidad o experimento.",
+      "Un escrito largo donde se exponen opiniones, argumentos y una conclusión.",
+      "Una lista de palabras derivadas que terminan con las letras S o Z."
+    ],
+    "answer": 0,
+    "explanation": "Un cartel es una lámina de papel, cartón u otro material con dibujos, imágenes y palabras cortas que sirve para dar un mensaje o llamar la atención sobre algo."
+  },
+  {
+    "topic": "El cartel",
+    "question": "¿Cuáles son los tres tipos de cartel ilustrados en tu cuaderno?",
+    "options": [
+      "Publicitario, informativo y reivindicativo.",
+      "Instructivo, argumentativo y narrativo.",
+      "Receta, manual y experimento.",
+      "Pasado, presente y futuro."
+    ],
+    "answer": 0,
+    "explanation": "Los tres tipos de cartel ilustrados en tus apuntes son: Publicitario, Informativo y Reivindicativo."
+  }
+];
+
+    let currentIdx = 0;
+    let score = 0;
+    let answered = false;
+    let userAnswers = [];
+
+    function startQuiz() {
+      currentIdx = 0;
+      score = 0;
+      userAnswers = [];
+      document.getElementById('start-screen').classList.remove('active');
+      document.getElementById('result-screen').classList.remove('active');
+      document.getElementById('quiz-screen').classList.add('active');
+      renderQuestion();
+    }
+
+    function renderQuestion() {
+      answered = false;
+      const q = questions[currentIdx];
+      document.getElementById('q-counter').textContent = 'Pregunta ' + (currentIdx + 1) + ' de ' + questions.length;
+      document.getElementById('q-topic').textContent = q.topic;
+      document.getElementById('score-live').textContent = 'Aciertos: ' + score;
+      document.getElementById('progress-bar').style.width = ((currentIdx / questions.length) * 100) + '%';
+      document.getElementById('question-text').textContent = q.question;
+
+      const feedback = document.getElementById('feedback-box');
+      feedback.className = 'feedback';
+      feedback.textContent = '';
+
+      document.getElementById('next-btn').style.display = 'none';
+
+      const container = document.getElementById('options-container');
+      container.innerHTML = '';
+
+      const indexedOptions = q.options.map((text, idx) => ({
+        text: text,
+        isCorrect: idx === q.answer
+      }));
+
+      for (let i = indexedOptions.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const temp = indexedOptions[i];
+        indexedOptions[i] = indexedOptions[j];
+        indexedOptions[j] = temp;
+      }
+
+      indexedOptions.forEach((opt) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'option-btn';
+        btn.textContent = opt.text;
+        btn.addEventListener('click', function() {
+          selectOption(btn, opt.isCorrect, indexedOptions, q);
+        });
+        container.appendChild(btn);
+      });
+    }
+
+    function selectOption(selectedBtn, isCorrect, renderedOptions, q) {
+      if (answered) return;
+      answered = true;
+
+      const buttons = document.querySelectorAll('.option-btn');
+      buttons.forEach((b, idx) => {
+        b.disabled = true;
+        if (renderedOptions[idx].isCorrect) {
+          b.classList.add('correct');
+        }
+      });
+
+      const feedback = document.getElementById('feedback-box');
+      if (isCorrect) {
+        score++;
+        selectedBtn.classList.add('correct');
+        feedback.className = 'feedback ok';
+        feedback.textContent = 'Correcto. ' + q.explanation;
+      } else {
+        selectedBtn.classList.add('wrong');
+        feedback.className = 'feedback bad';
+        feedback.textContent = 'Incorrecto. ' + q.explanation;
+      }
+
+      userAnswers.push({
+        question: q.question,
+        chosen: selectedBtn.textContent,
+        correct: q.options[q.answer],
+        isCorrect: isCorrect
+      });
+
+      document.getElementById('score-live').textContent = 'Aciertos: ' + score;
+      document.getElementById('progress-bar').style.width = (((currentIdx + 1) / questions.length) * 100) + '%';
+
+      const nextBtn = document.getElementById('next-btn');
+      nextBtn.style.display = 'inline-block';
+      nextBtn.textContent = currentIdx === questions.length - 1 ? 'Ver resultados' : 'Siguiente';
+    }
+
+    function nextQuestion() {
+      if (currentIdx < questions.length - 1) {
+        currentIdx++;
+        renderQuestion();
+      } else {
+        showResults();
+      }
+    }
+
+    function showResults() {
+      document.getElementById('quiz-screen').classList.remove('active');
+      document.getElementById('result-screen').classList.add('active');
+
+      const name = document.getElementById('student-name').value.trim();
+      const percent = Math.round((score / questions.length) * 100);
+      document.getElementById('final-score').textContent = score + '/' + questions.length;
+      document.getElementById('final-percent').textContent = percent + '%';
+
+      const title = document.getElementById('result-title');
+      const msg = document.getElementById('result-msg');
+      const who = name ? ', ' + name : '';
+
+      if (score === questions.length) {
+        title.textContent = 'Calificación perfecta' + who;
+        msg.textContent = 'Dominas todos los temas y reglas ortográficas de tus apuntes de Lenguajes.';
+      } else if (score >= 16) {
+        title.textContent = 'Excelente resultado' + who;
+        msg.textContent = 'Muy buen desempeño en todos los temas evaluados.';
+      } else if (score >= 12) {
+        title.textContent = 'Buen resultado' + who;
+        msg.textContent = 'Revisa los reactivos marcados en rojo para reforzar esos temas.';
+      } else {
+        title.textContent = 'Necesitas repasar' + who;
+        msg.textContent = 'Revisa tus apuntes y vuelve a presentar el examen.';
+      }
+
+      const review = document.getElementById('review-list');
+      review.innerHTML = '<h3>Revisión de reactivos:</h3><br/>';
+      userAnswers.forEach((item, i) => {
+        const div = document.createElement('div');
+        div.className = 'review-item ' + (item.isCorrect ? 'ok' : 'bad');
+        div.innerHTML = '<strong>' + (i + 1) + '. ' + item.question + '</strong><br/>' +
+          'Respuesta seleccionada: ' + item.chosen + (item.isCorrect ? ' (Correcta)' : ' (Incorrecta)') + '<br/>' +
+          (!item.isCorrect ? 'Respuesta correcta: <strong>' + item.correct + '</strong>' : '');
+        review.appendChild(div);
+      });
+    }
+
+    function restartQuiz() {
+      document.getElementById('quiz-screen').classList.remove('active');
+      document.getElementById('result-screen').classList.remove('active');
+      document.getElementById('start-screen').classList.add('active');
+    }
+  </script>
+</body>
+</html>
